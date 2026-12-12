@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8f1838">
+  <title>O melhor casal do mundo ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="musica" src="audio/musica.mp3" loop preload="none"></audio>
+  <main class="app">
+    <section id="tela-capa" class="screen cover active">
+      <div class="overlay"></div>
+      <div class="content">
+        <p class="eyebrow">FEITO COM MUITO AMOR E MACONHA</p>
+        <h1>Será que você conhece bem o melhor casal do mundo?</h1>
+        <p class="subtitle">Desafio pra vc minha baixinha fofinha 😝</p>
+        <button id="iniciar" class="btn primary">Iniciar ❤️</button>
+      </div>
+    </section>
+
+    <section id="tela-quiz" class="screen quiz-screen">
+      <div class="quiz-card">
+        <div class="topline">
+          <span id="contador">Pergunta 1 de 20</span>
+          <span class="mini-heart">♥</span>
+        </div>
+        <div class="progress"><div id="progresso"></div></div>
+        <div id="pergunta-fundo" class="question-image"></div>
+        <div class="question-content">
+          <p class="eyebrow">QUIZ DO CASAL</p>
+          <h2 id="pergunta"></h2>
+          <div id="opcoes" class="options"></div>
+          <p id="aviso" class="feedback" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tela-avaliacao" class="screen final-screen">
+      <div class="final-card">
+        <p class="eyebrow">CHEGAMOS AO FINAL!</p>
+        <h2>Tua vez agora chatinha 💗</h2>
+        <p>O que você achou do nosso quiz?</p>
+        <div class="rating" role="group" aria-label="Avalie de um a cinco corações">
+          <button class="heart" data-rating="1" aria-label="1 coração">♥</button>
+          <button class="heart" data-rating="2" aria-label="2 corações">♥</button>
+          <button class="heart" data-rating="3" aria-label="3 corações">♥</button>
+          <button class="heart" data-rating="4" aria-label="4 corações">♥</button>
+          <button class="heart" data-rating="5" aria-label="5 corações">♥</button>
+        </div>
+        <label for="opiniao"> Qq c achou do quiz minha linda? 😝</label>
+        <textarea id="opiniao" rows="5" placeholder="Escreva aqui o que quiser..."></textarea>
+        <button id="ver-carta" class="btn primary">Continuar 💌</button>
+      </div>
+    </section>
+
+    <section id="tela-carta" class="screen letter-screen">
+      <article class="letter-card">
+        <p class="eyebrow">UMA CARTINHA PRA GAROTA MAIS IMPORTANTE DA MINHA VIDA</p>
+        <h2>Meu amor,</h2>
+        <div id="texto-carta" class="letter-text"></div>
+        <div id="pergunta-promessa" class="promise hidden">
+          <h2>Você quer passar a vida todinha comigo, meu amor?</h2>
+          <div class="promise-actions">
+            <button class="btn primary" data-answer="yes">Sim ❤️</button>
+            <button class="btn secondary" data-answer="no">Não 🙃</button>
+          </div>
+        </div>
+        <div id="resposta-promessa" class="promise hidden">
+          <h2 id="texto-promessa"></h2>
+          <div class="promise-actions">
+            <button class="btn primary" data-answer="yes">Sim ❤️</button>
+            <button class="btn secondary" data-answer="no">Não 🙃</button>
+          </div>
+        </div>
+        <div id="final-amor" class="hidden love-ending">
+          <h2>Amo você, minha baixinha!</h2>
+          <div class="big-heart">♥</div>
+        </div>
+        <div id="negativa" class="hidden">
+          <h2>Para de larpar 🙄</h2>
+          <button id="responder-novamente" class="btn primary">Responder novamente</button>
+        </div>
+      </article>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
